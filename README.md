@@ -15,5 +15,10 @@ A lightweight, responsive task manager built with **HTML**, **CSS**, and **Vanil
 
 ## 🛠️ Built With
 - HTML5
-- CSS3 (Flexbox & Custom Properties)
+- CSS3 (Flexbox)
 - JavaScript (ES6 & Web Storage API)
+
+## 📌 Future Improvements
+- [ ] Add task priority labels (Low, Medium, High)
+- [ ] Add dark mode toggle
+- [ ] Add due dates for tasks
